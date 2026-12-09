@@ -3,6 +3,8 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Lab_05_1/Lab_05_1.vcxproj" />
+  <Project Path="Lab_05_1/Lab_05_1.vcxproj" Id="ba50476a-740f-4786-9638-2c56df07f5fc" />
+  <Project Path="Lab_05_2/Lab_05_2.vcxproj" Id="1a6126fa-e9a4-4946-b931-3c7bc420a191" />
   <Project Path="UnitTest_05_1/UnitTest_05_1.vcxproj" />
+  <Project Path="UnitTest_05_2/UnitTest_05_2.vcxproj" />
 </Solution>
