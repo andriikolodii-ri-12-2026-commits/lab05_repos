@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="Lab_05_1/Lab_05_1.vcxproj" />
+  <Project Path="UnitTest_05_1/UnitTest_05_1.vcxproj" />
 </Solution>
