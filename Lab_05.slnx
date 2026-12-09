@@ -7,8 +7,10 @@
   <Project Path="Lab_05_2/Lab_05_2.vcxproj" Id="1a6126fa-e9a4-4946-b931-3c7bc420a191" />
   <Project Path="Lab_05_3/Lab_05_3.vcxproj" Id="9f02f400-b635-4ec0-9cc0-350cd603bfed" />
   <Project Path="Lab_05_4/Lab_05_4.vcxproj" Id="57dfc5b6-db82-4080-97b6-85d326cfb01a" />
+  <Project Path="Lab_05_5/Lab_05_5.vcxproj" Id="9e3f3182-5eaf-4b3a-86b2-74a76cd8067c" />
   <Project Path="UnitTest_05_1/UnitTest_05_1.vcxproj" />
   <Project Path="UnitTest_05_2/UnitTest_05_2.vcxproj" />
   <Project Path="UnitTest_05_3/UnitTest_05_3.vcxproj" />
   <Project Path="UnitTest_05_4/UnitTest_05_4.vcxproj" />
+  <Project Path="UnitTest_05_5/UnitTest_05_5.vcxproj" />
 </Solution>
